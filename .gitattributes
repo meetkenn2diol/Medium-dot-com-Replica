@@ -1,0 +1,2 @@
+# Treat all SVGs as binary, so Git never changes line endings
+*.svg -text
